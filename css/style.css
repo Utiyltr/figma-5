@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #feaf00;
+  padding-top: 150px;
+  height: 900px;
+  padding-left: 270px;
+}
+.container {
+  width: 475px;
+  height: 570px;
+  background-color: white;
+  border-radius: 20px;
+  padding-top: 45px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 40px;
+}
+#index-h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 32px;
+  border-left: 6px solid #f8d442;
+  padding-left: 12px;
+  margin-left: 36px;
+  margin-bottom: 45px;
+}
+#index-h4 {
+  margin-left: 165px;
+  font-size: 22px;
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 10px;
+}
+#index-p {
+  margin-left: 50px;
+  color: #6c6c6c;
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 50px;
+}
+#index-email {
+  margin-bottom: 10px;
+  color: #6c6c6c;
+}
+#index-email-inp {
+  border: 1px solid #e5e5e5;
+  margin-bottom: 20px;
+  padding-top: 15px;
+  padding-bottom: 14px;
+  padding-left: 15px;
+  padding-right: 235px;
+  border-radius: 5px;
+}
+#index-Password {
+  margin-bottom: 10px;
+  color: #6c6c6c;
+}
+#index-Password-inp {
+  border: 1px solid #e5e5e5;
+  margin-bottom: 30px;
+  padding-top: 15px;
+  padding-bottom: 14px;
+  padding-left: 15px;
+  border-radius: 5px;
+  padding-right: 235px;
+}
+#index-btn {
+ text-decoration: none;
+ color: white;
+ background-color: #feaf00;
+ padding-top: 14px;
+ padding-bottom: 13px;
+ padding-left: 175px;
+ padding-right: 175px;
+ border-radius: 5px;
+ 
+}
+#index-p2{
+  color: #6c6c6c;
+  padding-left:70px;
+  margin-top: 30px;
+  
+}
+#index-span{
+  text-decoration: none;
+  color: #feaf00;
+  border-bottom: 1px solid #feaf00;
+}
+.nav{
+  display: flex;
+}

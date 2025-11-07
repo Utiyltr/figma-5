@@ -1,0 +1,221 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,body{
+  font-family: "Montserrat", sans-serif;
+}
+.nav {
+  display: flex;
+}
+.left {
+  width: 270px;
+  background-color: #f2eae1;
+  padding-top: 20px;
+  padding-bottom: 30px;
+}
+#home-h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  border-left: 4px solid #f8d442;
+  padding-left: 12px;
+  margin-left: 25px;
+  margin-bottom: 55px;
+}
+#home-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin-left: 50px;
+  margin-bottom: 20px;
+}
+#home-p {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-left: 60px;
+}
+#home-p2 {
+  color: #feaf00;
+  margin-left: 100px;
+  margin-bottom: 80px;
+}
+.home {
+  display: flex;
+  gap: 15px;
+  background-color: #feaf00;
+  padding-top: 11px;
+  padding-bottom: 13px;
+  padding-left: 41px;
+  padding-right: 75px;
+  border-radius: 5px;
+  margin-left: 40px;
+  margin-right: 35px;
+  margin-bottom: 30px;
+  text-decoration: none;
+}
+#home-a {
+  text-decoration: none;
+  color: black;
+}
+.Course {
+  gap: 15px;
+  display: flex;
+  margin-left: 83px;
+  margin-right: 35px;
+  margin-bottom: 30px;
+}
+.Students {
+  gap: 15px;
+  display: flex;
+  margin-left: 83px;
+  margin-right: 35px;
+  margin-bottom: 30px;
+}
+.Payment {
+  gap: 15px;
+  display: flex;
+  margin-left: 83px;
+  margin-right: 35px;
+  margin-bottom: 30px;
+}
+.Report {
+  gap: 15px;
+  display: flex;
+  margin-left: 83px;
+  margin-right: 35px;
+  margin-bottom: 30px;
+}
+.Settings {
+  gap: 15px;
+  display: flex;
+  margin-left: 83px;
+  margin-right: 35px;
+  margin-bottom: 150px;
+}
+.logout {
+  display: flex;
+  gap: 25px;
+  margin-left: 90px;
+}
+#home-logout {
+  text-decoration: none;
+  color: black;
+}
+.right {
+  margin-left: 30px;
+  padding-top: 15px;
+}
+.header {
+  display: flex;
+}
+#header-img {
+  margin-top: 7px;
+  margin-right: 815px;
+  margin-bottom: 21px;
+}
+#header-inp {
+  border: 2px solid #e5e5e5;
+  padding-top: 9px;
+  padding-bottom: 11px;
+  padding-left: 13px;
+  padding-right: 12px;
+  position: relative;
+  margin-right: 30px;
+  border-radius: 10px;
+  color: #c4c4c4;
+}
+#header-img2 {
+  position: absolute;
+  margin-left: 990px;
+  margin-top: 14px;
+}
+.footer {
+  display: flex;
+  margin-top: 30px;
+}
+.card-1 {
+  background-color: #f0f9ff;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 10px;
+  width: 255px;
+  height: 160px;
+  margin-right: 30px;
+}
+.card-2 {
+  background-color: #fef6fb;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 10px;
+  width: 255px;
+  height: 160px;
+  margin-right: 30px;
+}
+.card-3 {
+  background-color: #fefbec;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 10px;
+  width: 255px;
+  height: 160px;
+  margin-right: 30px;
+}
+.card-4 {
+  background-color: #feaf00;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 10px;
+  width: 255px;
+  height: 160px;
+  margin-right: 30px;
+}
+#card-img {
+  margin-bottom: 15px;
+}
+#card-img2 {
+  margin-bottom: 18px;
+}
+#card-img3 {
+  margin-bottom: 16px;
+}
+#card-img4 {
+  margin-bottom: 20px;
+}
+#card-str{
+margin-bottom: 10px;
+color: #6C6C6C;
+}
+#card-str4{
+  margin-bottom: 10px;
+  color: white;
+}
+#card-p{
+  margin-left: 160px;
+  font-size: 30px;
+  font-weight: bold;
+}
+#card-p2{
+  margin-left: 170px;
+  font-size: 30px;
+  font-weight: bold;
+}
+#card-p3{
+  margin-left: 40px;
+  font-size: 30px;
+  font-weight: bold;
+}
+#card-p4{
+  margin-left: 190px;
+  font-size: 30px;
+  font-weight: bold;
+}
